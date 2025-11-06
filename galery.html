@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Web Pribadi</title>
+	</head>
+	<body>
+		<h1  style="color:black">Selamat datang</h1>
+		 <header>
+     <h3>
+		<a href="index.html"style="color:red">Home</a> |
+		<a href="contact.html"style="color:blue">Contact</a> |
+		<a href="about.html"style="color:orange">About</a> |
+		<a href="galery.html"style="color:green">Galery</a> |
+		<a href="multimedia.html"style="color: #008cba">Multimedia</a>
+
+		</h3>
+    </header>
+
+
+		<hr>
+
+        <style>
+        body {
+            font-family:  times new roman;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: green;
+            text-align: center;
+        }
+        /* Style untuk galeri menggunakan Flexbox */
+        .gallery {
+            list-style: none; /* Hilangkan bullet point */
+            padding: 0;
+            display: flex; /* Menggunakan Flexbox untuk tata letak kolom */
+            flex-wrap: wrap; /* Memungkinkan gambar pindah baris */
+            gap: 20px; /* Jarak antar item */
+            justify-content: center;
+        }
+        .gallery li {
+            width: 250px; /* Lebar setiap kotak galeri */
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+            background-color: #fff;
+        }
+        .gallery img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: auto;
+            border: 5px solid green; /* Bingkai sederhana */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Galeri Kegiatan & Karya</h1>
+        <p style="text-align: center;">Berikut adalah beberapa foto yang mewakili kegiatan atau karya yang pernah saya buat.</p>
+
+        <hr>
+        
+        <section id="foto-kegiatan">
+            <h2>Kumpulan Foto</h2>
+            <ul class="gallery">
+                <li>
+		<p><strong> Dokumentasi dari [Rutinan atau Kegiatan ROHIS ].</strong></p>
+
+                    <img src="FR1.jpg" style="width: 300px;border-radius: 10px">
+			<img src="FR2.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FR3.jpeg" style="width: 300px;border-radius: 10px"> 
+			<img src="FR4.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FR5.jpeg" style="width: 300px;border-radius: 10px"> 
+			<img src="FR6.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FR7.jpeg" style="width: 300px;border-radius: 10px"> 
+			<img src="FR8.jpg" style="width: 300px;border-radius: 10px">
+                </li>                    
+                <li>
+		 <p><strong> Dokumentasi dari    [Kegiatan OSIS]   .</strong></p>
+			<img src="fos1.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="fos2.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="fos3.jpeg" style="width: 300px;border-radius: 10px"> 
+			<img src="fos4.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="fos5.jpg" style="width: 300px;border-radius: 10px">
+			<img src="fos6.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="fos7.jpg"style="width: 300px;border-radius: 10px">
+			<img src="fos8.jpg" style="width: 300px;border-radius: 10px">
+                                    </li>
+		<li>
+			<p><strong> Dokumentasi dari [Kegiatan bersama teman sekelas].</strong></p>
+
+      			<img src="FK1.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FK2.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FK3.jpeg" style="width: 300px;border-radius: 10px"> 
+			<img src="FK5.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FK6.jpeg" style="width: 300px;border-radius: 10px">
+			<img src="FK7.jpeg" style="width: 300px;border-radius: 10px">
+			
+                    </li>
+
+                </ul>
+        </section>
+
+        <hr>
+
+        <p style="text-align: center;">
+            <a href="index.html"> &lt;&lt; Halaman Utama</a>         </p>
+
+    </div>
+	<hr>
+		<footer style="text-align: center; padding: 10px; background-color: #333; color: white; margin-top: 20px;">
+        <p>&copy; 2025 Nizar. Semua Hak Cipta Dilindungi.</p>
+        <p>Proyek Website Pribadi - Modul HTML Dasar.</p>
+    </footer>
+
+  
+
+
+
+</body>
+</html>
